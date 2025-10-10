@@ -1,15 +1,15 @@
-import { Button } from "@/components/ui/button";
+import { Link } from 'react-router-dom'
 
-export default function Hero() {
+function Hero() {
   return (
-    <section className="h-screen flex flex-col justify-center items-center bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-center p-6">
-      <h1 className="text-5xl font-bold mb-4">WebSypher</h1>
-      <p className="text-xl max-w-xl mb-6">
-        Empowering your business with modern web solutions, design, and strategy.
-      </p>
-      <Button className="bg-white text-indigo-600 font-semibold rounded-2xl px-6 py-3 shadow-lg hover:scale-105 transition">
-        Get Started
-      </Button>
+    <section className="h-screen flex items-center justify-center bg-gradient-to-r from-indigo-500 to-purple-600 text-white text-center px-6">
+      <div>
+        <h1 className="text-5xl font-bold mb-4">Build Your Digital Future with WebSypher</h1>
+        <p className="text-lg mb-6">We craft modern websites, apps, and digital solutions that make businesses thrive.</p>
+        <Link to="/services" className="bg-white text-indigo-600 px-6 py-3 rounded-full font-semibold shadow-md hover:bg-gray-200">Explore Services</Link>
+      </div>
     </section>
-  );
+  )
 }
+
+export default Hero
